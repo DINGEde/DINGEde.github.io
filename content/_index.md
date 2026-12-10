@@ -9,7 +9,7 @@ type: landing
 sections:
   - block: resume-biography-3
     content:
-      # 对应 content/authors/ 下的目录名
+      # 对应 data/authors/me.yaml 里的 slug
       username: me
       text: ''
       # 需要 CV 按钮时取消注释，并把文件放到 static/uploads/

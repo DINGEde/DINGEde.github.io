@@ -14,8 +14,7 @@ status:
 # 职位/方向，显示在名字下面，例如 "PhD Candidate in Computer Science"
 role: ''
 # 一段简介，支持多行
-bio: |-
-  TODO: 一段两三行的自我介绍。
+bio: ''
 
 affiliations: []
 

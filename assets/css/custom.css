@@ -1,0 +1,12 @@
+/* ═══════════════════════════════════════════════════════════════
+   Site-level style overrides.
+   HugoBlox automatically picks up assets/css/custom.css and loads
+   it after the theme stylesheet, so rules here win.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Education cards: the block ships with `md:grid-cols-2 xl:grid-cols-3`,
+   which squeezes long degree names ("MSc in Electronic Information")
+   into two or three lines. Use one card per row instead. */
+#section-resume-biography-3 .grid.md\:grid-cols-2.xl\:grid-cols-3 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}

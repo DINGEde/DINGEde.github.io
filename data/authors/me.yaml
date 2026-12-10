@@ -11,19 +11,36 @@ name:
 postnominals: []
 status:
   icon: ''
-# 职位/方向，显示在名字下面，例如 "PhD Candidate in Computer Science"
-role: ''
-# 一段简介，支持多行
-bio: ''
+role: AI Infra · InferMatrix Team
+bio: |-
+  I work on AI infrastructure — the systems layer between a model and the
+  service that serves it. MSc in Electronic Information (National University
+  of Defense Technology, 2026) and BEng in Artificial Intelligence (Southeast
+  University, 2023). I contribute to vLLM-GR, the vLLM extension for
+  generative recommendation serving.
 
-affiliations: []
+affiliations:
+  - name: InferMatrix Team
+    url: ''
 
-# 联系方式 / 学术主页，icon 可用 brands/github、academicons/google-scholar、at-symbol 等
-links: []
+links:
+  - icon: brands/github
+    url: https://github.com/DINGEde
 
-interests: []
+interests:
+  - AI Infrastructure
+  - LLM Serving Systems
+  - Generative Recommendation
 
-education: []
+education:
+  - degree: MSc in Electronic Information
+    institution: National University of Defense Technology
+    start: 2023-09-01
+    end: 2026-06-30
+  - degree: BEng in Artificial Intelligence
+    institution: Southeast University
+    start: 2019-09-01
+    end: 2023-06-30
 
 experience: []
 

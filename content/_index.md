@@ -30,15 +30,33 @@ sections:
         size: medium # small | medium | large | xl | xxl
         shape: circle # circle | square | rounded
 
-  # 写研究方向后取消注释
-  # - block: markdown
-  #   content:
-  #     title: 'Research'
-  #     subtitle: ''
-  #     text: |-
-  #       一两段研究方向介绍。
-  #   design:
-  #     columns: '1'
+  - block: markdown
+    content:
+      title: 'Research'
+      subtitle: 'AI infrastructure for generative recommendation serving'
+      text: |-
+        I work on the systems layer that turns a recommendation model into a
+        served product. In **InferMatrix Team** we build
+        [vLLM-GR](https://github.com/vllm-project/vllm-gr) — an extension of
+        [vLLM](https://github.com/vllm-project/vllm) that brings generative
+        recommendation models to production.
+
+        - **One submission for the whole beam search.** The frontend submits the
+          request once; the engine drives prefill and every decode step, then
+          returns ranked candidates and their scores in a single response.
+        - **Beam attention and KV-cache reuse.** All beams attend to the same
+          cached prompt, each step carries the selected parent's suffix forward,
+          and the prefix cache skips repeated prefill across requests.
+        - **On-device beam postprocessing.** Device kernels apply catalog
+          constraints and select the best valid continuations, avoiding a host
+          round trip per beam decision.
+        - **One config, several entry points.** The same `gr` configuration
+          drives offline Python inference, OpenAI-compatible HTTP completions,
+          and gRPC serving, on CUDA GPUs and Ascend NPUs.
+
+        vLLM-GR was released by the vLLM community in November 2026.
+    design:
+      columns: '1'
 
   # 有了 publications 之后再启用下面两块
   # - block: collection

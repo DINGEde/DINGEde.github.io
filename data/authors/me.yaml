@@ -14,10 +14,10 @@ status:
 role: AI Infra · InferMatrix Team
 bio: |-
   I work on AI infrastructure — the systems layer between a model and the
-  service that serves it. MSc in Electronic Information (National University
-  of Defense Technology, 2026) and BEng in Artificial Intelligence (Southeast
-  University, 2023). I contribute to vLLM-GR, the vLLM extension for
-  generative recommendation serving.
+  service that serves it. Master of Electronic Information (National University
+  of Defense Technology, 2026) and Bachelor of Engineering in Artificial
+  Intelligence (Southeast University, 2023). I contribute to vLLM-GR, the vLLM
+  extension for generative recommendation serving.
 
 affiliations:
   - name: InferMatrix Team
@@ -33,11 +33,11 @@ interests:
   - Generative Recommendation
 
 education:
-  - degree: MSc in Electronic Information
+  - degree: Master of Electronic Information
     institution: National University of Defense Technology
     start: 2023-09-01
     end: 2026-06-30
-  - degree: BEng in Artificial Intelligence
+  - degree: Bachelor of Engineering in Artificial Intelligence
     institution: Southeast University
     start: 2019-09-01
     end: 2023-06-30

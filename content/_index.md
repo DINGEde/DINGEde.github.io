@@ -30,14 +30,15 @@ sections:
         size: medium # small | medium | large | xl | xxl
         shape: circle # circle | square | rounded
 
-  - block: markdown
-    content:
-      title: 'Research'
-      subtitle: ''
-      text: |-
-        TODO: 在这里写研究方向。这段文字对应的就是本文件。
-    design:
-      columns: '1'
+  # 写研究方向后取消注释
+  # - block: markdown
+  #   content:
+  #     title: 'Research'
+  #     subtitle: ''
+  #     text: |-
+  #       一两段研究方向介绍。
+  #   design:
+  #     columns: '1'
 
   # 有了 publications 之后再启用下面两块
   # - block: collection

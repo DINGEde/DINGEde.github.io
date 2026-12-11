@@ -31,6 +31,19 @@ sections:
         shape: circle # circle | square | rounded
 
   - block: markdown
+    id: publications
+    content:
+      title: 'Publications'
+      text: |-
+        **Neural Mixture Density Processes**
+
+        **Yi Ding (first author)**, Qi Tao, Xingxing Liang, Longfei Zhang, Yiqin Lv, Weitao Song, Fangjie Yang, Cheems Wang, and Guangquan Cheng
+
+        Accepted at **CVPR 2026** · [Official poster page](https://cvpr.thecvf.com/virtual/2026/poster/38353) · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Neural_Mixture_Density_Processes_CVPR_2026_paper.html)
+    design:
+      columns: '1'
+
+  - block: markdown
     content:
       title: 'Research'
       subtitle: 'AI infrastructure for generative recommendation serving'

@@ -39,7 +39,7 @@ sections:
 
           **Yi Ding**, Qi Tao, Xingxing Liang, Longfei Zhang, Yiqin Lv, Weitao Song, Fangjie Yang, Cheems Wang, Guangquan Cheng. (First author)
 
-          *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026). Accepted.*
+          *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2026 (Poster)*
     design:
       columns: '1'
 

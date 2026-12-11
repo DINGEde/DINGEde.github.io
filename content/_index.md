@@ -35,11 +35,11 @@ sections:
     content:
       title: 'Publications'
       text: |-
-        **Neural Mixture Density Processes**
+        - **Neural Mixture Density Processes**
 
-        **Yi Ding (first author)**, Qi Tao, Xingxing Liang, Longfei Zhang, Yiqin Lv, Weitao Song, Fangjie Yang, Cheems Wang, and Guangquan Cheng
+          **Yi Ding**, Qi Tao, Xingxing Liang, Longfei Zhang, Yiqin Lv, Weitao Song, Fangjie Yang, Cheems Wang, Guangquan Cheng. (First author)
 
-        Accepted at **CVPR 2026** · [Official poster page](https://cvpr.thecvf.com/virtual/2026/poster/38353) · [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Neural_Mixture_Density_Processes_CVPR_2026_paper.html)
+          *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026). Accepted.*
     design:
       columns: '1'
 
